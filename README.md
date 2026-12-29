@@ -2,7 +2,7 @@
 This the demo for git &amp; github class.
 
 # teacher 
-Shradhak khapra
+Shradhak khapra..
 
 # student 
 Anish Ganiga
